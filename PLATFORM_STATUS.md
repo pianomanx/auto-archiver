@@ -1,6 +1,6 @@
 # Platform Status
 
-Last run: 2026-12-07T17:53:17.158989+00:00  
+Last run: 2026-12-14T23:53:01.278386+00:00  
 Auto Archiver version: 1.2.9
 
 | Platform | Content Type | Config | Accessible | Archived |
@@ -12,7 +12,7 @@ Auto Archiver version: 1.2.9
 | bluesky | single_image | barebones | :white_check_mark: | :white_check_mark: |
 | bluesky | text_only | barebones | :white_check_mark: | :white_check_mark: |
 | twitter | video | barebones | :white_check_mark: | :white_check_mark: |
-| twitter | sensitive_photo | barebones | :white_check_mark: | :white_check_mark: |
+| twitter | sensitive_photo | barebones | :x: | :x: |
 | twitter | text_only | barebones | :white_check_mark: | :white_check_mark: |
 | truthsocial | video | barebones | :x: | :x: |
 | truthsocial | text_only | barebones | :x: | :x: |
